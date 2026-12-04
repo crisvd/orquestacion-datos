@@ -6,7 +6,7 @@
 | `Lakehouse.data_dir` | resource | `data` | Folder with `bronze/` and `warehouse.duckdb` |
 | `Lakehouse.source` | resource | `fixtures` | `fixtures` (committed snapshot) or `http` (live API) |
 | `retry_delay`, `max_retries` | `build_definitions(...)` | 30 s, 3 | Step retry policy: exponential backoff with jitter; tests use 0.01 s |
-| `FRESHNESS_DAYS` | `orquestacion/assets.py` | per indicator (UF/UTM 0; USD, EUR, copper, policy rate 5; CPI 75; Imacec and unemployment 110) | Allowed age of the latest observation. Daily series: a long weekend plus a day; monthly series: their publication lag |
+| `FRESHNESS_DAYS` | `orquestacion/assets.py` | per indicator (UF 0; UTM 31; USD, EUR, copper, policy rate 5; CPI 75; Imacec and unemployment 110) | Allowed age of the latest observation. Daily series: a long weekend plus a day; monthly series: their publication lag |
 | `DAILY` | `orquestacion/assets.py` | uf, dolar, euro, libra_cobre, tpm | A stale daily series is an ERROR; a stale monthly one a WARN |
 | `YEARS` | `orquestacion/assets.py` | 2019 to next year | The partitions |
 | Schedule | `orquestacion/definitions.py` | `0 7 * * *`, `America/Santiago` | When the daily refresh runs |

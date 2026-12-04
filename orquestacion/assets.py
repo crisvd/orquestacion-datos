@@ -29,7 +29,7 @@ YEARS = dg.StaticPartitionsDefinition([str(y) for y in range(FIRST_YEAR, date.to
 
 # How stale the latest observation of an indicator may be before the data counts as "stopped arriving".
 # Daily series: a long weekend plus a day. Monthly series publish with a lag (CPI ~ 1 month, Imacec and unemployment ~ 2).
-FRESHNESS_DAYS = {"uf": 0, "dolar": 5, "euro": 5, "libra_cobre": 5, "tpm": 5, "utm": 0, "ipc": 75, "imacec": 110, "tasa_desempleo": 110}
+FRESHNESS_DAYS = {"uf": 0, "dolar": 5, "euro": 5, "libra_cobre": 5, "tpm": 5, "utm": 31, "ipc": 75, "imacec": 110, "tasa_desempleo": 110}
 DAILY = {"uf", "dolar", "euro", "libra_cobre", "tpm"}
 
 
